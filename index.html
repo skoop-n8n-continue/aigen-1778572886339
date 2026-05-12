@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goes Down Smooth | Skoop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #00b7af;
+            --dark: #10181f;
+            --light: #ffffff;
+            --secondary: #6a7071;
+            --font-main: 'Inter', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+            overflow: hidden; /* Optimized for digital signage */
+            height: 100vh;
+            width: 100vw;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            width: 100%;
+        }
+
+        .hero {
+            position: relative;
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background-color: #000;
+        }
+
+        .hero img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.7;
+            animation: slow-zoom 20s infinite alternate linear;
+        }
+
+        @keyframes slow-zoom {
+            from { transform: scale(1); }
+            to { transform: scale(1.1); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            padding: 2rem;
+            background: rgba(16, 24, 31, 0.6);
+            backdrop-filter: blur(8px);
+            border-radius: 1rem;
+            border: 1px solid rgba(0, 183, 175, 0.3);
+            max-width: 80%;
+        }
+
+        h1 {
+            font-size: clamp(3rem, 8vw, 6rem);
+            font-weight: 800;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+            line-height: 1;
+            margin-bottom: 1rem;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        p.tagline {
+            font-size: clamp(1.2rem, 3vw, 2rem);
+            color: var(--light);
+            font-weight: 400;
+            opacity: 0.9;
+        }
+
+        .footer-branding {
+            height: 120px;
+            background-color: var(--dark);
+            border-top: 4px solid var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 4rem;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .circle {
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary);
+            border-radius: 50%;
+        }
+
+        .brand-name {
+            font-weight: 800;
+            font-size: 1.5rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .cta-text {
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .icon {
+            width: 24px;
+            height: 24px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="hero">
+            <img src="https://skoop-signage-storage-v2-dev.s3.amazonaws.com/CDNtmZzsRdySQzyahFG_4wLTT3jZ7pw9NBUkdaAiVdY=_skoop_media_7f10745d970c978c7b8dab09efaae455_686802127.webp" alt="Goes Down Smooth">
+            <div class="hero-content">
+                <h1>Goes Down Smooth</h1>
+                <p class="tagline">The ultimate refreshment for your day.</p>
+            </div>
+        </section>
+
+        <footer class="footer-branding">
+            <div class="brand-logo">
+                <div class="circle"></div>
+                <span class="brand-name">SKOOP</span>
+            </div>
+            <div class="cta-text">
+                <span>Discover More</span>
+                <img src="https://unpkg.com/lucide-static@latest/icons/arrow-right.svg" class="icon" style="filter: invert(58%) sepia(91%) saturate(2852%) hue-rotate(143deg) brightness(97%) contrast(101%);">
+            </div>
+        </footer>
+    </main>
+</body>
+</html>
